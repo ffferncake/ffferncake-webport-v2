@@ -1,23 +1,24 @@
-import Navbar from "../components/layout/navbar";
-import Footer from "../components/layout/footer";
-import HeroSection from "../components/sections/hero-section";
-import AboutSection from "../components/sections/about-section";
-import ProjectsSection from "../components/sections/projects-section";
-import AchievementsSection from "../components/sections/achievements-section";
-import EmailSection from "../components/sections/email-section";
+import SiteNav from "../components/site-nav";
+import Journey from "../components/journey/journey";
+import ToolboxSection from "../components/toolbox-section";
+import ProjectsSection from "../components/projects-section";
+import ContactSection from "../components/contact-section";
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col bg-[#121212]">
-      <Navbar />
-      <div className="container mt-24 mx-auto px-12 py-4">
-        <HeroSection />
-        {/* <AchievementsSection /> */}
-        <AboutSection />
+    <>
+      <a className="skip-link" href="#projects">Skip to projects</a>
+      <SiteNav />
+      <main>
+        <Journey />
+        <ToolboxSection />
         <ProjectsSection />
-        <EmailSection />
-      </div>
-      <Footer />
-    </main>
+        <ContactSection />
+      </main>
+      <footer className="site-footer">
+        <span>© {new Date().getFullYear()} Fern Nichanun</span>
+        <a href="#journey">Ride again from Bangkok</a>
+      </footer>
+    </>
   );
 }

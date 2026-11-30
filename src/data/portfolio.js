@@ -1,0 +1,139 @@
+// Single source of truth for portfolio content.
+// Edit text here — the sections read from these arrays.
+
+export const profile = {
+  name: "Fern Nichanun",
+  role: "Front-end developer for maps and satellite data",
+  email: "fernnichanun@gmail.com",
+  cv: "https://docs.google.com/presentation/d/1z7HzCXi2YN3cB4-aMu2r1YaA_lvp-Hnor0B5jhDNz0A/edit?usp=sharing",
+  intro:
+    "I build web and mobile interfaces where the data has coordinates — satellite missions, vessel tracking, weather layers, routing and field surveys. I trained as a survey and GIS engineer in Bangkok and Seoul, so I care about what the map means as much as how it looks.",
+};
+
+export const education = [
+  { period: "2005.05 – 2017.02", logo: "/images/education/kus.gif", title: "Kasetsart University Laboratory School", detail: "Science and mathematics programme" },
+  { period: "2017.07 – 2021.04", logo: "/images/education/ku-modified.png", title: "Kasetsart University", detail: "Survey Engineering and Geographic Information. GPA 3.37 / 4.0, second-class honours" },
+  { period: "2022.03 – 2024.02", logo: "/images/education/yonsei-university-emblem.png", title: "Yonsei University", detail: "Civil and Environmental Engineering (Survey and Geographic Information). GPA 4.00 / 4.30, Spatial Computing for Sustainable Infrastructure Lab" },
+];
+
+export const experience = [
+  { period: "2020.04 – 2020.06", logo: "/images/education/gis-logo.png", title: "CDG Group Thailand, GIS Co., Ltd.", detail: "Survey and mapping engineer intern, aero department" },
+  { period: "2020.12 – 2022.02", logo: "/images/education/logo-jica.png", title: "Japan International Cooperation Agency (JICA)", detail: "Research assistant, building web map applications" },
+  { period: "2021.06 – 2022.01", logo: "/images/education/maholan.png", title: "Maholan Co., Ltd.", detail: "Data engineer and developer: ETL, web scraping, web maps, dashboards and React Native apps" },
+  { period: "2022.02 – 2024.01", logo: "/images/education/maholan.png", title: "Maholan Co., Ltd.", detail: "Freelance front-end developer for web map and dashboard applications" },
+  { period: "2024.06 – 2025.09", logo: "/images/education/mapsea.png", title: "mapsea Corporation (주식회사 맵시)", detail: "Front-end developer, Seoul. Real-time global vessel monitoring and weather layer development" },
+  { period: "2025.09 – now", logo: "/images/telepix-doubleline.jpg", title: "TelePIX Co., Ltd. (텔레픽스)", detail: "Front-end developer, Seoul. Building the satellite Mission Planning System and Mission Control System (MPS / MCS)", current: true },
+];
+
+export const skillGroups = [
+  { label: "Front-end", items: ["React", "Next.js", "React Native", "JavaScript", "HTML / CSS"] },
+  { label: "Maps & GIS", items: ["QGIS", "ArcGIS Pro / ArcMap", "GeoServer", "MapServer"] },
+  { label: "Data", items: ["Node.js", "PostgreSQL / PostGIS", "MySQL", "Hive", "Python", "Apache Airflow / ETL"] },
+];
+
+export const languages = [
+  { name: "Thai", level: "Native" },
+  { name: "Korean", level: "TOPIK level 5 (202 / 300)" },
+  { name: "English", level: "TOEIC 850 / 990, TOEIC Speaking 170 / 200 (AL), IELTS 6.5" },
+];
+
+export const honors = [
+  "3rd place and GISTDA Award, Galileo Hackathon",
+  "Participant, Galileo and Smart RTK Hackathon",
+  "Outstanding Student Medal, Kasetsart University (2020)",
+  "Highest GPA in Survey Engineering and Geographic Information (2020)",
+  "Outstanding International Student Scholarship III, Yonsei University",
+  "Outstanding Scholarship, Kasetsart University",
+];
+
+export const projectFilters = ["All", "Web", "Mobile", "Design"];
+
+export const projects = [
+  { title: "Disaster & weather monitor", category: "Web", stack: "Web GIS, real-time layers", image: "/images/portfolio/web-monitoring.png", text: "Live temperature, pressure and wind layers for watching hazards as they develop." },
+  { title: "Obstacle-avoidance routing", category: "Web", stack: "Spatial routing", image: "/images/portfolio/web-direction-1.png", text: "Route planning that steers around obstacles and explains the direction it picks." },
+  { title: "Fire hotspot explorer", category: "Web", stack: "Satellite data", image: "/images/portfolio/hotspot-check-1.png", text: "Filter and inspect satellite-detected fire hotspots by area and date.", github: "https://github.com/ffferncake/fire-hotspot-check" },
+  { title: "Forest boundary check", category: "Mobile", stack: "Mobile GIS", image: "/images/portfolio/forest-mobile.png", text: "A field app that checks whether a location overlaps protected forest land." },
+  { title: "glTF model viewer", category: "Web", stack: "Three.js", image: "/images/portfolio/gl-tfmodel-viewer.png", text: "Open and inspect glTF 3D models right in the browser.", github: "https://github.com/ffferncake/gltf-visualization-app", link: "https://gltf-visualization-fern.netlify.app" },
+  { title: "Kasetsart University map", category: "Web", stack: "Campus GIS", image: "/images/portfolio/ku-webmap-1.png", text: "Searchable campus map with building information." },
+  { title: "Weather app", category: "Web", stack: "Weather API", image: "/images/portfolio/weather-app.png", text: "Daily and weekly forecasts for any city.", github: "https://github.com/ffferncake/weather-app", link: "https://weather-fern.netlify.app" },
+  { title: "Working status monitor", category: "Mobile", stack: "React Native", image: "/images/portfolio/mwa-mobile.png", text: "Real-time working status for teams out in the field." },
+  { title: "Beer 3D mock-up", category: "Web", stack: "Three.js", image: "/images/portfolio/beer3-d.png", text: "An interactive 3D product mock-up.", github: "https://github.com/ffferncake/3D-Beer", link: "https://3d-beer-fern.netlify.app" },
+  { title: "Direction app design", category: "Design", stack: "UI design", image: "/images/portfolio/web-direction-design.png", text: "Interface design for the routing application." },
+  { title: "Monitoring dashboard design", category: "Design", stack: "UI design", image: "/images/portfolio/web-monitoring-design-1.png", text: "Environmental monitoring dashboard concept." },
+  { title: "Monitoring dashboard, variant", category: "Design", stack: "UI design", image: "/images/portfolio/web-monitoring-design-2.png", text: "An alternative layout and visual system for the same dashboard." },
+  { title: "Web service (API) portal design", category: "Design", stack: "UI design", image: "/images/portfolio/api-service-design.png", text: "A portal for finding and trying spatial web services." },
+  { title: "Portfolio, first edition", category: "Web", stack: "React", image: "/images/portfolio/web-port-v1.png", text: "The first version of this site.", github: "https://github.com/ffferncake/ffferncake-webport", link: "https://ferncake.netlify.app/" },
+  { title: "Baram travel agency", category: "Design", stack: "Figma", image: "/images/portfolio/baram-design.png", text: "Website design for a travel agency.", link: "https://www.figma.com/file/nM9qKrxwrmxnX1GCUUxPp8/travel-app-design" },
+  { title: "Ah-Chim coffee shop", category: "Design", stack: "Figma", image: "/images/portfolio/ah-chim-coffee-shop.png", text: "Mobile ordering app for a coffee shop.", link: "https://www.figma.com/proto/mG1JDAtrenAyoRgBBP4bIO/" },
+];
+
+export const socials = [
+  { label: "GitHub", href: "https://github.com/ffferncake", icon: "/images/sns-icon/github-negative.png" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/nichanun-trakulphudphong/", icon: "/images/sns-icon/linked-in-negative.png" },
+  { label: "Instagram", href: "https://www.instagram.com/ferncake/", icon: "/images/sns-icon/instagram-negative.png" },
+  { label: "Medium", href: "https://medium.com/@fernnichanun", icon: "/images/sns-icon/medium-negative.png" },
+  { label: "KakaoTalk QR code", href: "/images/sns-icon/kakao-qr.jpg", icon: "/images/sns-icon/kakao.png" },
+  { label: "LINE", href: "https://line.me/ti/p/JTehJXJst6", icon: "/images/sns-icon/line-white.png" },
+];
+
+// ---------- Journey (scroll story) ----------
+// Each stop is one screen of the horizontal journey from Bangkok to Seoul.
+// `items` pull from education / experience above; `fact` is the clickable object's note.
+const byTitle = (list, title, period) => list.find((i) => i.title === title && (!period || i.period === period));
+
+export const journeyStops = [
+  {
+    id: "hello",
+    place: "Bangkok",
+    coords: [13.7563, 100.5018],
+    title: "Hi, I'm Fern.",
+    text: "Front-end developer for maps and satellite data. Scroll to ride along from Bangkok to Seoul — click the glowing things on the way.",
+    vehicle: "tuktuk",
+    fact: { label: "Bangkok", text: "Where it started: school, university and my first map apps." },
+  },
+  {
+    id: "school",
+    place: "Bangkok",
+    coords: [13.847, 100.5696],
+    title: "School and university",
+    items: [byTitle(education, "Kasetsart University Laboratory School"), byTitle(education, "Kasetsart University")],
+    vehicle: "tuktuk",
+    fact: { label: "Galileo Hackathon", text: "3rd place and the GISTDA Award at the Galileo Hackathon, plus the Highest GPA award in my department (2020)." },
+  },
+  {
+    id: "first-jobs",
+    place: "Bangkok",
+    coords: [13.7367, 100.5232],
+    title: "Survey, data and first map apps",
+    items: [byTitle(experience, "CDG Group Thailand, GIS Co., Ltd."), byTitle(experience, "Japan International Cooperation Agency (JICA)"), byTitle(experience, "Maholan Co., Ltd.", "2021.06 – 2022.01")],
+    vehicle: "tuktuk",
+    fact: { label: "Survey kit", text: "Survey engineering came first: GNSS, total stations and aerial mapping, before I moved into code." },
+  },
+  {
+    id: "flight",
+    place: "Over the East China Sea",
+    coords: [27.5, 121.6],
+    title: "Off to Korea",
+    items: [byTitle(education, "Yonsei University"), byTitle(experience, "Maholan Co., Ltd.", "2022.02 – 2024.01")],
+    vehicle: "plane",
+    fact: { label: "Korean", text: "TOPIK level 5 (202 / 300). I also speak Thai and English." },
+  },
+  {
+    id: "harbour",
+    place: "Seoul",
+    coords: [37.5172, 126.9407],
+    title: "Tracking ships worldwide",
+    items: [byTitle(experience, "mapsea Corporation (주식회사 맵시)")],
+    vehicle: "boat",
+    fact: { label: "Vessel tracking", text: "Real-time positions of ships around the globe, with weather layers on top." },
+  },
+  {
+    id: "orbit",
+    place: "Seoul, and a little higher",
+    coords: [37.5665, 126.978],
+    title: "Now: satellites",
+    items: [byTitle(experience, "TelePIX Co., Ltd. (텔레픽스)")],
+    vehicle: "rocket",
+    fact: { label: "Mission planning", text: "I build the front-end for TelePIX's satellite Mission Planning and Mission Control systems." },
+  },
+];
