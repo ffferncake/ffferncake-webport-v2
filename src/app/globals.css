@@ -62,6 +62,7 @@ p { text-wrap: pretty; }
 .scene-card { position: absolute; right: max(24px, 6vw); top: calc(var(--nav-h) + 4svh); width: min(500px, 46vw); max-height: calc(100svh - var(--nav-h) - var(--ground-h) - 18svh); overflow: auto; padding: 22px 24px; border-radius: 26px; background: rgba(255, 255, 255, 0.9); box-shadow: 0 18px 50px rgba(34, 32, 46, 0.14); color: var(--ink); transform: translateY(14px); opacity: 0.65; transition: transform 0.4s ease, opacity 0.4s ease; }
 .scene.is-active .scene-card { transform: none; opacity: 1; }
 .scene-card h2 { margin: 0 0 14px; font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 800; }
+.stop-text { margin: 0; font-size: 1.05rem; line-height: 1.55; color: var(--muted); }
 .stop-items { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
 .stop-items li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; }
 .stop-logo { width: 44px; height: 44px; display: grid; place-items: center; padding: 5px; border-radius: 12px; background: #fff; box-shadow: inset 0 0 0 1px rgba(34, 32, 46, 0.1); }

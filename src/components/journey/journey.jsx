@@ -119,7 +119,8 @@ export default function Journey() {
                   <div className="scene-card">
                     <p className="scene-place">{stop.place}</p>
                     <h2 id={`stop-${stop.id}`}>{stop.title}</h2>
-                    <ol className="stop-items">
+                    {stop.text && <p className="stop-text">{stop.text}</p>}
+                    {stop.items && <ol className="stop-items">
                       {stop.items.map((item) => (
                         <li key={item.title + item.period}>
                           <span className="stop-logo"><Image src={item.logo} alt="" width={44} height={44} /></span>
@@ -130,7 +131,7 @@ export default function Journey() {
                           </div>
                         </li>
                       ))}
-                    </ol>
+                    </ol>}
                   </div>
                 )}
                 <AnimatePresence>
