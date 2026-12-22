@@ -37,13 +37,16 @@ export const languages = [
   { name: "English", level: "TOEIC 850 / 990, TOEIC Speaking 170 / 200 (AL), IELTS 6.5" },
 ];
 
+// `proofs` are photos of certificates shown when the certificate icon is clicked.
+const cert = (file, caption) => ({ src: `/images/certificates/${file}`, caption });
+
 export const honors = [
-  "3rd place and GISTDA Award, Galileo Hackathon",
-  "Participant, Galileo and Smart RTK Hackathon",
-  "Outstanding Student Medal, Kasetsart University (2020)",
-  "Highest GPA in Survey Engineering and Geographic Information (2020)",
-  "Outstanding International Student Scholarship III, Yonsei University",
-  "Outstanding Scholarship, Kasetsart University",
+  { text: "3rd place and GISTDA Award, Galileo Hackathon", proofs: [cert("galileo-hackathon-3rd-place.jpg", "Certificate: 3rd place and GISTDA Award, Galileo Hackathon")] },
+  { text: "Participant, Galileo and Smart RTK Hackathon (2019)", proofs: [cert("galileo-smart-rtk-participation.jpg", "Certificate of participation, Galileo & Smart RTK Hackathon, 26–27 August 2019"), cert("galileo-smart-rtk-pitching.jpg", "Pitching our project at the Galileo & Smart RTK Hackathon")] },
+  { text: "Outstanding Student Medal, Kasetsart University (2020)" },
+  { text: "Highest GPA in Survey Engineering and Geographic Information (2020)", proofs: [cert("highest-gpa-2020.jpg", "Certificate: highest GPA in Survey Engineering and Geographic Information, 2020")] },
+  { text: "Outstanding International Student Scholarship III, Yonsei University" },
+  { text: "Outstanding Scholarship, Kasetsart University" },
 ];
 
 export const projectFilters = ["All", "Web", "Mobile", "Design"];

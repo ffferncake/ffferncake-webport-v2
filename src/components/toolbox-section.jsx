@@ -1,6 +1,22 @@
+"use client";
+import { useCallback, useState } from "react";
+import ProofViewer from "./proof-viewer";
 import { honors, languages, skillGroups } from "../data/portfolio";
 
+function CertificateIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="3" y="4" width="18" height="13" rx="2" />
+      <path d="M7 8h10M7 11h6" />
+      <circle cx="16.5" cy="15.5" r="2.5" fill="var(--yellow)" />
+      <path d="M15.3 17.6 14.5 21l2-1 2 1-.8-3.4" />
+    </svg>
+  );
+}
+
 export default function ToolboxSection() {
+  const [viewing, setViewing] = useState(null);
+  const close = useCallback(() => setViewing(null), []);
   return (
     <section id="toolbox" className="toolbox block" aria-labelledby="toolbox-title">
       <div className="block-head">
@@ -25,8 +41,21 @@ export default function ToolboxSection() {
       </div>
       <div className="honors">
         <h3>Awards and scholarships</h3>
-        <ul>{honors.map((h) => <li key={h}>{h}</li>)}</ul>
+        <ul>
+          {honors.map((h) => (
+            <li key={h.text}>
+              <span>{h.text}</span>
+              {h.proofs && (
+                <button type="button" className="proof-button" onClick={() => setViewing(h)} aria-label={`View certificate: ${h.text}`} title="View certificate">
+                  <CertificateIcon />
+                  {h.proofs.length > 1 && <span className="proof-count">{h.proofs.length}</span>}
+                </button>
+              )}
+            </li>
+          ))}
+        </ul>
       </div>
+      <ProofViewer title={viewing?.text} proofs={viewing?.proofs} onClose={close} />
     </section>
   );
 }
