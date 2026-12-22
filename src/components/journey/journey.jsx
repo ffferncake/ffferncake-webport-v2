@@ -129,7 +129,7 @@ export default function Journey() {
               <article key={stop.id} className={`scene scene--${stop.id} ${active === i ? "is-active" : ""}`} aria-labelledby={`stop-${stop.id}`}>
                 <div className="scene-art"><Art open={factOpen} onToggle={toggle} fit={narrow ? "xMidYMax slice" : "xMidYMax meet"} /></div>
                 {i === 0 && (
-                  <div className="hello-portrait"><Image src="/images/journey/fern-portrait-hello.png" alt="Illustration of Fern" width={526} height={560} priority /></div>
+                  <div className="hello-portrait"><Image src="/images/journey/fern-portrait-front.png" alt="Illustration of Fern" width={553} height={560} priority /></div>
                 )}
                 {i === 0 ? (
                   <div className="scene-intro">
