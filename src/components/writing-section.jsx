@@ -1,4 +1,4 @@
-import { articles, linkedinPost, mediumProfile } from "../data/portfolio";
+import { articles, linkedinPost, mediumProfile, publications } from "../data/portfolio";
 
 const fmt = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 
@@ -23,6 +23,19 @@ export default function WritingSection() {
         <a href={mediumProfile} target="_blank" rel="noreferrer">All posts on Medium</a>
         <a href={linkedinPost.href} target="_blank" rel="noreferrer">My post on LinkedIn ({linkedinPost.date})</a>
       </p>
+
+      <div className="publications">
+        <h3>Publications</h3>
+        <ol>
+          {publications.map((p) => (
+            <li key={p.title}>
+              <p className="pub-title">{p.title}</p>
+              <p className="pub-venue">{p.venue}</p>
+              {p.href && <a className="pub-link" href={p.href} target="_blank" rel="noreferrer">Show publication</a>}
+            </li>
+          ))}
+        </ol>
+      </div>
     </section>
   );
 }

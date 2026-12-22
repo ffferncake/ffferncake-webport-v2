@@ -158,3 +158,10 @@ export const articles = [
 export const courses = [
   { title: "Astrophysics: Exploring Exoplanets (ANU-ASTRO2x)", issuer: "ANUx, Australian National University, on edX", date: "May 2020", kind: "Verified certificate", href: "https://courses.edx.org/certificates/10327f1b55114b1ca9e5f3a1adfa39bc" },
 ];
+
+// ---------- Publications ----------
+export const publications = [
+  { title: "Exploring the relationship between academic performance and movement behaviors during the first two semesters of first-year college students", venue: "Yonsei University Library", href: "https://library.yonsei.ac.kr/search/detail/CATTOT000002184112" },
+  { title: "Parallelizing Random Forests for fire hotspot detection and prediction (병렬화 랜덤포레스트를 이용한 산불 핫스팟 탐지와 예측)", venue: "Korean Society of Surveying, Geodesy, Photogrammetry, and Cartography (2023 한국측량학회 정기학술발표회)", year: "2023" },
+  { title: "[AHW21-07] Climate change effect the relationship between land-use and poverty in major cities of Thailand", venue: "Japan Geoscience Union Meeting 2021", year: "2021" },
+];
