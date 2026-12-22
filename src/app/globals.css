@@ -217,6 +217,7 @@ p { text-wrap: pretty; }
 .note::before { content: ""; position: absolute; top: -9px; left: 50%; width: 70px; height: 20px; translate: -50% 0; rotate: -3deg; background: rgba(255, 209, 102, 0.75); border-radius: 2px; }
 .note:hover, .note:focus-within { translate: 0 -4px; }
 .note-meta { display: flex; justify-content: space-between; gap: 10px; margin: 0 0 8px; color: var(--muted); font-size: 0.8125rem; }
+.note--linkedin .note-meta span { background: rgba(10, 102, 194, 0.12); color: #0a66c2; }
 .note-meta span { padding: 1px 9px; border-radius: 999px; background: rgba(239, 71, 111, 0.1); color: #c0284f; font-weight: 600; }
 .note h3 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.25; }
 .note-link { text-decoration: none; }
