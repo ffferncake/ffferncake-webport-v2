@@ -163,7 +163,7 @@ p { text-wrap: pretty; }
 .postcard-actions a { text-underline-offset: 3px; }
 
 .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; padding-bottom: 110px; }
-.contact-memoji { width: 150px; height: auto; }
+.contact-memoji { width: 180px; height: auto; }
 .contact-left > p { max-width: 28em; color: var(--muted); font-size: 1.0625rem; }
 .contact-left a { font-weight: 600; text-underline-offset: 3px; }
 .socials { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
