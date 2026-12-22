@@ -17,6 +17,7 @@ import { sceneArt } from "./scene-art";
 import { journeyStops } from "../../data/portfolio";
 
 const N = journeyStops.length;
+const VEHICLES = [...new Set(journeyStops.map((s) => s.vehicle))];
 const STOPS = journeyStops.map((_, i) => i / (N - 1));
 
 // Sky colours per stop: Bangkok morning → day → flight → harbour sunset → orbit night.
@@ -168,11 +169,13 @@ export default function Journey() {
         </motion.div>
 
         <motion.div className={`rider rider--${vehicle}`} style={{ y: riderY, rotate: tilt, "--spin": spin }} aria-hidden="true">
-          <AnimatePresence mode="popLayout" initial={false}>
-            <motion.div key={vehicle} className="rider-vehicle" initial={{ opacity: 0, scale: 0.6, y: 20 }} animate={{ opacity: 1, scale: 1, y: 0 }} exit={{ opacity: 0, scale: 0.6, y: -20 }} transition={{ type: "spring", stiffness: 260, damping: 18 }}>
-              <Vehicle kind={vehicle} />
-            </motion.div>
-          </AnimatePresence>
+          {/* All vehicles stay mounted and cross-fade with CSS, so a fast scroll
+              can never leave an old one stuck on screen. */}
+          {VEHICLES.map((kind) => (
+            <div key={kind} className={`rider-vehicle ${kind === vehicle ? "is-on" : ""}`}>
+              <Vehicle kind={kind} />
+            </div>
+          ))}
         </motion.div>
 
         <div className="journey-hud">
