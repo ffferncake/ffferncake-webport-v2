@@ -24,7 +24,8 @@ function TukTuk() {
       <path d="M60 52 L252 52 L252 60 L60 60 Z" fill="#17705a" />
       {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={70 + i * 30} y="52" width="15" height="8" fill="#ffd166" />)}
       {/* passenger opening with Fern */}
-      <rect x="108" y="60" width="118" height="92" rx="10" fill="#fff4dc" />
+      <rect x="104" y="58" width="6" height="94" rx="3" fill="#17705a" />
+      <rect x="226" y="58" width="6" height="94" rx="3" fill="#17705a" />
       <image href={FACE} x="118" y="62" width="96" height="96" />
       {/* body */}
       <path d="M40 150 Q36 112 70 104 L100 100 L100 172 L40 172 Z" fill="#ef476f" />
