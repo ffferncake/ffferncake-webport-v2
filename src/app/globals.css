@@ -56,6 +56,8 @@ p { text-wrap: pretty; }
 .scene-intro h1 { margin: 0; font-size: clamp(3.4rem, 9vw, 7.5rem); line-height: 0.9; letter-spacing: -0.04em; font-weight: 800; font-stretch: 90%; }
 .scene-intro > p:not(.scene-place) { max-width: 30em; margin: 18px 0 20px; font-size: clamp(1rem, 1.4vw, 1.2rem); }
 .skip-journey { font-weight: 600; text-underline-offset: 4px; }
+.hello-portrait { position: absolute; z-index: 3; right: max(24px, 8vw); top: calc(var(--nav-h) + 3svh); width: clamp(190px, 22vw, 320px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 50% 40%, #fff8e6, #ffe3ad); border: 6px solid #fff; box-shadow: 0 16px 36px rgba(34, 32, 46, 0.16); }
+.hello-portrait img { position: absolute; left: 50%; bottom: 0; width: 94%; height: auto; translate: -50% 0; }
 .scene-place { display: inline-block; margin: 0 0 12px; padding: 3px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.7); color: var(--ink); font-size: 0.875rem; font-weight: 600; }
 
 /* Info card for each stop */
@@ -142,7 +144,9 @@ p { text-wrap: pretty; }
 .lang-list dd { margin: 0; font-size: 0.875rem; opacity: 0.92; }
 .honors { margin-top: 28px; padding: 24px 26px; border: 2px dashed rgba(34, 32, 46, 0.2); border-radius: 22px; }
 .honors h3 { margin: 0 0 12px; font-size: 1.15rem; }
-.honors ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 28px; margin: 0; padding-left: 20px; color: var(--muted); }
+.honors ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 32px; margin: 0; padding: 0; list-style: none; color: var(--muted); }
+.honors li { position: relative; padding-left: 30px; line-height: 1.45; }
+.honors li::before { content: ""; position: absolute; left: 0; top: 0.1em; width: 18px; height: 18px; border-radius: 50%; background: var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 4.5l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z' fill='%2322202e'/%3E%3C/svg%3E") center / 12px no-repeat; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
 .filters button { padding: 8px 16px; border: 2px solid var(--ink); border-radius: 999px; background: transparent; font-weight: 600; cursor: pointer; }
@@ -195,6 +199,7 @@ p { text-wrap: pretty; }
   .site-nav ul a { padding: 12px 16px; font-size: 1rem; }
   .scene-art { height: 36svh; }
   .scene-intro { top: calc(var(--nav-h) + 4svh); }
+  .hello-portrait { top: auto; right: 12px; bottom: calc(var(--ground-h) + 25svh); width: 112px; border-width: 4px; }
   .scene-card { left: 16px; right: 16px; width: auto; top: calc(var(--nav-h) + 2svh); max-height: 44svh; padding: 16px 18px; border-radius: 20px; }
   .scene-card h2 { font-size: 1.45rem; margin-bottom: 10px; }
   .stop-items { gap: 10px; }
