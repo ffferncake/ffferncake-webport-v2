@@ -33,8 +33,16 @@ export const skillGroups = [
 
 export const languages = [
   { name: "Thai", level: "Native" },
-  { name: "Korean", level: "TOPIK level 5 (202 / 300)" },
-  { name: "English", level: "TOEIC 850 / 990, TOEIC Speaking 170 / 200 (AL), IELTS 6.5" },
+  { name: "Korean", level: "Advanced, TOPIK level 5" },
+  { name: "English", level: "Professional, TOEIC 850 and IELTS 6.5" },
+];
+
+// Language test results, newest first. `value / max` drives the bar.
+export const testScores = [
+  { test: "TOPIK", note: "한국어능력시험 · Korean", value: 202, max: 300, display: "202 / 300", detail: "Level 5 of 6", date: "May 2025" },
+  { test: "TOEIC Speaking", note: "English", value: 170, max: 200, display: "170 / 200", detail: "Advanced Low", date: "Apr 2024" },
+  { test: "IELTS", note: "English", value: 6.5, max: 9, display: "6.5 / 9.0", detail: "Overall band", date: "Oct 2021" },
+  { test: "TOEIC", note: "English", value: 850, max: 990, display: "850 / 990", detail: "Listening and reading", date: "Nov 2020" },
 ];
 
 // `proofs` are photos of certificates shown when the certificate icon is clicked.

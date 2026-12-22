@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useState } from "react";
 import ProofViewer from "./proof-viewer";
-import { courses, honors, languages, skillGroups } from "../data/portfolio";
+import { courses, honors, languages, skillGroups, testScores } from "../data/portfolio";
 
 function CertificateIcon() {
   return (
@@ -38,6 +38,19 @@ export default function ToolboxSection() {
             {languages.map((l) => <div key={l.name}><dt>{l.name}</dt><dd>{l.level}</dd></div>)}
           </dl>
         </section>
+      </div>
+      <div className="scores">
+        <h3>Language test scores</h3>
+        <ul>
+          {testScores.map((t) => (
+            <li key={t.test}>
+              <p className="score-test">{t.test}<span>{t.note}</span></p>
+              <p className="score-value">{t.display}</p>
+              <span className="score-bar" aria-hidden="true"><span style={{ width: `${Math.round((t.value / t.max) * 100)}%` }} /></span>
+              <p className="score-meta">{t.detail} · {t.date}</p>
+            </li>
+          ))}
+        </ul>
       </div>
       <div className="honors">
         <h3>Awards and scholarships</h3>
