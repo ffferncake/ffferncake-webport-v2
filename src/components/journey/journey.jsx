@@ -24,6 +24,24 @@ const SKY_TOP = ["#ffcf6e", "#9fd3ff", "#8fc9ff", "#5fb2ff", "#7c7ee0", "#0d1233
 const SKY_BOTTOM = ["#fff0cf", "#e9f6ff", "#e3f3ff", "#d6efff", "#f6b7c8", "#2a2f6b"];
 // How high the rider sits above the ground at each stop (plane flies, rocket lifts off).
 const RIDER_Y = ["0svh", "0svh", "0svh", "-30svh", "0svh", "-22svh"];
+// Scroll pacing: the journey pauses at every stop, and longest at the last one,
+// so the page doesn't drop into the next section right after the rocket.
+const HOLD_START = 0.05;
+const HOLD_STOP = 0.06;
+const HOLD_END = 0.16;
+const MOVE = (1 - HOLD_START - HOLD_END - HOLD_STOP * (N - 2)) / (N - 1);
+const PACE_IN = [0, HOLD_START];
+const PACE_OUT = [0, 0];
+const HOLD_CENTER = [HOLD_START / 2];
+for (let i = 1; i < N; i += 1) {
+  const arrive = PACE_IN[PACE_IN.length - 1] + MOVE;
+  PACE_IN.push(arrive); PACE_OUT.push(i);
+  const hold = i < N - 1 ? HOLD_STOP : HOLD_END;
+  HOLD_CENTER.push(Math.min(1, arrive + hold / 2));
+  if (i < N - 1) { PACE_IN.push(arrive + HOLD_STOP); PACE_OUT.push(i); }
+}
+PACE_IN.push(1); PACE_OUT.push(N - 1);
+
 const GROUND = { hello: "road", school: "road", "first-jobs": "road", flight: "sea", harbour: "sea", orbit: "pad" };
 
 // Great-circle distance in km, for the trip counter.
@@ -62,7 +80,8 @@ export default function Journey() {
   }, []);
 
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
-  const progress = useSpring(scrollYProgress, { stiffness: 140, damping: 28, mass: 0.4 });
+  const paced = useTransform(scrollYProgress, PACE_IN, PACE_OUT.map((v) => v / (N - 1)));
+  const progress = useSpring(paced, { stiffness: 140, damping: 28, mass: 0.4 });
 
   const x = useTransform(progress, [0, 1], ["0vw", `-${(N - 1) * 100}vw`]);
   const skyTop = useTransform(progress, STOPS, SKY_TOP);
@@ -87,13 +106,13 @@ export default function Journey() {
     if (!el) return;
     const top = el.getBoundingClientRect().top + window.scrollY;
     const travel = el.offsetHeight - window.innerHeight;
-    window.scrollTo({ top: top + (i / (N - 1)) * travel, behavior: reduce ? "auto" : "smooth" });
+    window.scrollTo({ top: top + HOLD_CENTER[i] * travel, behavior: reduce ? "auto" : "smooth" });
   };
 
   const vehicle = journeyStops[active].vehicle;
 
   return (
-    <section ref={ref} id="journey" className="journey" style={{ height: `${N * 110}svh` }} aria-label="My journey from Bangkok to Seoul">
+    <section ref={ref} id="journey" className="journey" style={{ height: `${N * 150}svh` }} aria-label="My journey from Bangkok to Seoul">
       <div className="journey-stage">
         <motion.div className="sky" style={{ background: sky }} />
 
