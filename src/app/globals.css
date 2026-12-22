@@ -198,10 +198,39 @@ p { text-wrap: pretty; }
 .proof-nav button:disabled { opacity: 0.35; cursor: default; }
 .proof-close { position: absolute; top: -14px; right: -14px; width: 38px; height: 38px; border: 0; border-radius: 50%; background: var(--ink); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3); }
 
+/* Courses */
+.courses { margin-top: 18px; padding: 24px 26px; border-radius: 22px; background: #fff; box-shadow: 0 10px 30px rgba(34, 32, 46, 0.06); }
+.courses h3 { margin: 0 0 14px; font-size: 1.15rem; }
+.courses ul { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.courses li { display: grid; grid-template-columns: 36px 1fr auto; gap: 14px; align-items: center; }
+.course-badge { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; background: #06d6a0; color: #fff; font-weight: 800; }
+.course-title { margin: 0; font-weight: 700; }
+.course-meta { margin: 0; color: var(--muted); font-size: 0.875rem; }
+.course-link { padding: 8px 14px; border: 2px solid var(--ink); border-radius: 999px; font-size: 0.875rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.course-link:hover { background: var(--ink); color: #fff; }
+
+/* Writing */
+.notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin: 0; padding: 0; list-style: none; }
+.note { position: relative; display: flex; flex-direction: column; padding: 24px 22px 20px; border-radius: 6px 6px 18px 6px; background: #fffdf8 repeating-linear-gradient(transparent 0 27px, rgba(17, 138, 178, 0.12) 27px 28px); background-position: 0 58px; box-shadow: 0 2px 0 rgba(34, 32, 46, 0.06), 0 14px 30px rgba(34, 32, 46, 0.07); transition: translate 0.2s ease; }
+.note::before { content: ""; position: absolute; top: -9px; left: 50%; width: 70px; height: 20px; translate: -50% 0; rotate: -3deg; background: rgba(255, 209, 102, 0.75); border-radius: 2px; }
+.note:hover, .note:focus-within { translate: 0 -4px; }
+.note-meta { display: flex; justify-content: space-between; gap: 10px; margin: 0 0 8px; color: var(--muted); font-size: 0.8125rem; }
+.note-meta span { padding: 1px 9px; border-radius: 999px; background: rgba(239, 71, 111, 0.1); color: #c0284f; font-weight: 600; }
+.note h3 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.25; }
+.note-link { text-decoration: none; }
+.note-link::after { content: ""; position: absolute; inset: 0; }
+.note > p:not(.note-meta) { margin: 0 0 14px; color: var(--muted); font-size: 0.9375rem; line-height: 1.55; }
+.note-read { margin-top: auto; font-size: 0.875rem; font-weight: 700; color: var(--ink); }
+.note-read::after { content: " ↗"; }
+.writing-more { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 0; }
+.writing-more a { padding: 10px 18px; border: 2px solid var(--ink); border-radius: 999px; font-weight: 600; text-decoration: none; }
+.writing-more a:hover { background: var(--ink); color: #fff; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   .toolbox-grid { grid-template-columns: repeat(2, 1fr); }
   .postcards { grid-template-columns: repeat(2, 1fr); }
+  .notes { grid-template-columns: repeat(2, 1fr); }
   .block-head { grid-template-columns: 1fr; gap: 14px; }
 }
 @media (max-width: 700px) {
@@ -229,7 +258,9 @@ p { text-wrap: pretty; }
   .stop-dots button { width: 22px; height: 22px; }
   .scroll-hint { bottom: calc(var(--ground-h) + 2svh); }
   .block { padding-top: 80px; }
-  .toolbox-grid, .postcards, .contact { grid-template-columns: 1fr; }
+  .toolbox-grid, .postcards, .contact, .notes { grid-template-columns: 1fr; }
+  .courses li { grid-template-columns: 36px 1fr; }
+  .course-link { grid-column: 2; justify-self: start; }
   .honors ul { grid-template-columns: 1fr; }
   .site-footer { flex-direction: column; }
 }

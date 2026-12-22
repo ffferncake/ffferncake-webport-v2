@@ -2,6 +2,7 @@ import SiteNav from "../components/site-nav";
 import Journey from "../components/journey/journey";
 import ToolboxSection from "../components/toolbox-section";
 import ProjectsSection from "../components/projects-section";
+import WritingSection from "../components/writing-section";
 import ContactSection from "../components/contact-section";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
         <Journey />
         <ToolboxSection />
         <ProjectsSection />
+        <WritingSection />
         <ContactSection />
       </main>
       <footer className="site-footer">

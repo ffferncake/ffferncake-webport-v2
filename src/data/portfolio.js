@@ -140,3 +140,21 @@ export const journeyStops = [
     fact: { label: "Mission planning", text: "I build the front-end for TelePIX's satellite Mission Planning and Mission Control systems." },
   },
 ];
+
+// ---------- Writing (Medium) ----------
+export const mediumProfile = "https://medium.com/@fernnichanun";
+export const linkedinPost = { href: "https://www.linkedin.com/feed/update/urn:li:activity:7501516367746015232/", date: "September 2026" };
+
+export const articles = [
+  { title: "Spatial SQL: spatial relationship & functions", date: "2025-08-08", tag: "PostGIS", text: "PostGIS functions for merging, comparing, measuring and buffering geometries, all inside SQL.", href: "https://medium.com/@fernnichanun/spatial-sql-spatial-relationship-functions-f7a6cbba7dc3" },
+  { title: "Understanding the 3 formats of latitude and longitude", date: "2025-05-15", tag: "Coordinates", text: "Decimal degrees, degrees with decimal minutes and DMS, plus small React helpers to convert between them.", href: "https://medium.com/@fernnichanun/%EF%B8%8F-understanding-the-3-formats-of-latitude-and-longitude-5ac6e95410d9" },
+  { title: "Making the world flat: understanding map projections", date: "2025-05-14", tag: "Cartography", text: "Map projections grouped by surface and by what they preserve, with a note on projections in Mapbox.", href: "https://medium.com/@fernnichanun/%EF%B8%8F-making-the-world-flat-understanding-map-projections-366304dc1afa" },
+  { title: "Data retrieval processing with spatial SQL (via QGIS)", date: "2025-04-03", tag: "QGIS", text: "Querying Thai fire hotspot data to find the peak day and province, and telling forest fires from crop burning.", href: "https://medium.com/@fernnichanun/data-retrieval-processing-with-spatial-sql-via-qgis-2db0af4fd77e" },
+  { title: "How to display GeoJSON from an API / MapServer on Mapbox", date: "2024-02-09", tag: "Mapbox", text: "Loading a GeoJSON layer from a MapServer endpoint onto a Mapbox map in React, with a custom icon.", href: "https://medium.com/@fernnichanun/how-to-display-geojson-from-api-mapserver-on-mapbox-9713ddbc1164" },
+  { title: "Spatial data integration into PostgreSQL & PostGIS with QGIS", date: "2023-11-12", tag: "PostGIS", text: "Connecting QGIS to PostgreSQL and importing a spatial file, such as Thailand's provinces, into PostGIS.", href: "https://medium.com/@fernnichanun/spatial-data-integration-into-postgresql-postgis-with-qgis-3b36f4b9c8d8" },
+];
+
+// ---------- Courses & certificates ----------
+export const courses = [
+  { title: "Astrophysics: Exploring Exoplanets (ANU-ASTRO2x)", issuer: "ANUx, Australian National University, on edX", date: "May 2020", kind: "Verified certificate", href: "https://courses.edx.org/certificates/10327f1b55114b1ca9e5f3a1adfa39bc" },
+];

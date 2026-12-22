@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useState } from "react";
 import ProofViewer from "./proof-viewer";
-import { honors, languages, skillGroups } from "../data/portfolio";
+import { courses, honors, languages, skillGroups } from "../data/portfolio";
 
 function CertificateIcon() {
   return (
@@ -51,6 +51,21 @@ export default function ToolboxSection() {
                   {h.proofs.length > 1 && <span className="proof-count">{h.proofs.length}</span>}
                 </button>
               )}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className="courses">
+        <h3>Courses and certificates</h3>
+        <ul>
+          {courses.map((c) => (
+            <li key={c.href}>
+              <span className="course-badge" aria-hidden="true">✓</span>
+              <div>
+                <p className="course-title">{c.title}</p>
+                <p className="course-meta">{c.kind}, {c.issuer} · {c.date}</p>
+              </div>
+              <a className="course-link" href={c.href} target="_blank" rel="noreferrer">View certificate</a>
             </li>
           ))}
         </ul>
