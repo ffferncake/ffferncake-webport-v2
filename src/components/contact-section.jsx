@@ -32,7 +32,7 @@ export default function ContactSection() {
   return (
     <section id="contact" className="contact block" aria-labelledby="contact-title">
       <div className="contact-left">
-        <Image className="contact-memoji" src="/images/journey/fern-laptop.png" alt="Fern's Memoji typing on a laptop" width={260} height={252} />
+        <Image className="contact-memoji" src="/images/journey/fern-avatar-laptop.png" alt="Illustration of Fern waving from her laptop" width={260} height={283} />
         <h2 id="contact-title">Next stop: your project?</h2>
         <p>Tell me about the map, the data or the role. You can also email me at <a href={`mailto:${profile.email}`}>{profile.email}</a>.</p>
         <p><a className="cv-link" href={profile.cv} target="_blank" rel="noreferrer">Open my CV</a></p>

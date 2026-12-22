@@ -1,5 +1,5 @@
 "use client";
-const FACE = "/images/journey/fern-memoji.png";
+const FACE = "/images/journey/fern-avatar.png";
 
 // A wheel that spins with scroll: the rotation comes from the --spin CSS variable
 // that the journey sets on the rider.
