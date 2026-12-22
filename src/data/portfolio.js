@@ -45,7 +45,7 @@ export const honors = [
   { text: "Participant, Galileo and Smart RTK Hackathon (2019)", proofs: [cert("galileo-smart-rtk-participation.jpg", "Certificate of participation, Galileo & Smart RTK Hackathon, 26–27 August 2019"), cert("galileo-smart-rtk-pitching-2019.jpg", "Pitching our project at the Galileo & Smart RTK Hackathon")] },
   { text: "Outstanding Student Medal, Kasetsart University (2020)" },
   { text: "Second-class honours, graduating with the highest GPA in Survey Engineering and Geographic Information, Kasetsart University (2020)", proofs: [cert("highest-gpa-2020.jpg", "Certificate: highest GPA in Survey Engineering and Geographic Information, 2020")] },
-  { text: "Outstanding International Student Scholarship III (three semesters) and Southeast Asia Special Living Scholarship, Yonsei University", proofs: [cert("yonsei-scholarship.jpg", "Yonsei University scholarship certificate, 2022–2023 (personal details hidden)")] },
+  { text: "Outstanding International Student Scholarship III (four semesters) and Southeast Asia Special Living Scholarship, Yonsei University", proofs: [cert("yonsei-scholarship-2024.jpg", "Yonsei University scholarship certificate, 2022–2023 (personal details hidden)")] },
   { text: "Outstanding Scholarship, Kasetsart University" },
 ];
 
